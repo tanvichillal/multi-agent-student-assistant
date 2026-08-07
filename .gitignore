@@ -1,0 +1,15 @@
+# credentials and tokens - never commit these
+credentials.json
+token_*.json
+
+# telegram session (once you set it up)
+*.session
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# env files if you use them later
+.env
